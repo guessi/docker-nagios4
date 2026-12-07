@@ -7,9 +7,9 @@
 
 ## Integrated Items
 
-* Nagios Core 4.5.11
-* Nagios Plugins 2.4.12
-* NRPE 4.1.3
+* Nagios Core 4.5.14
+* Nagios Plugins 2.5
+* NRPE 4.2.0
 
 
 ## Usage

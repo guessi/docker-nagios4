@@ -25,13 +25,13 @@ ARG DEBIAN_FRONTEND=noninteractive
 
 # ---- package version
 
-ENV NAGIOS_CORE_VERSION    4.5.11
+ENV NAGIOS_CORE_VERSION    4.5.14
 ENV NAGIOS_CORE_ARCHIVE    https://github.com/NagiosEnterprises/nagioscore/archive/refs/tags/nagios-${NAGIOS_CORE_VERSION}.tar.gz
 
-ENV NAGIOS_NRPE_VERSION    4.1.3
+ENV NAGIOS_NRPE_VERSION    4.2.0
 ENV NAGIOS_NRPE_ARCHIVE    https://github.com/NagiosEnterprises/nrpe/archive/refs/tags/nrpe-${NAGIOS_NRPE_VERSION}.tar.gz
 
-ENV NAGIOS_PLUGINS_VERSION 2.4.12
+ENV NAGIOS_PLUGINS_VERSION 2.5
 ENV NAGIOS_PLUGINS_ARCHIVE https://github.com/nagios-plugins/nagios-plugins/releases/download/release-${NAGIOS_PLUGINS_VERSION}/nagios-plugins-${NAGIOS_PLUGINS_VERSION}.tar.gz
 
 RUN apt update                                                             && \
